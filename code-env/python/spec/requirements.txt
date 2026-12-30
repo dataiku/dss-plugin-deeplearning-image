@@ -1,4 +1,5 @@
 scikit-learn<1.8
+tensorboard>=2.22,<2.23; python_version >= '3.14'
 tensorflow<2.21; python_version < '3.14'
 tensorflow>=2.22,<2.23; python_version >= '3.14'
 h5py<3.16
