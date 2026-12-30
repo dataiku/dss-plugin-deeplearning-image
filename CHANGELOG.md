@@ -1,5 +1,10 @@
 # Changelog
 
+## Version 3.1.0 - Enhancement release - 2026-12-30
+
+- Added supported Python version: 3.14
+- Makefile cleanup: release_info.json lines removed
+
 ## Version 3.0.0 - Python versions supported update - Breaking change - 2025-02
 - ⚠️ Drop python3.6 support
 - ⚠️ Base model weights needs redownloading to get weights in keras 3 format.
